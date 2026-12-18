@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>JavaScript Quiz</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="quiz-container">
+      <div class="quiz-card">
+        <div class="quiz-header">
+          <span class="quiz-label">JavaScript Quiz</span>
+          <span class="question-number">Question 1</span>
+        </div>
+
+        <div class="quiz-content">
+                    <!-- Question 1 -->
+          <div class="question-block">
+            <h1 class="question">What does HTML stand for?</h1>
+
+            <div class="answers">
+              <button class="answer" data-correct="true">Hyper Text Markup Language</button>
+              <button class="answer">High Text Machine Language</button>
+              <button class="answer">Hyperlink Text Management Language</button>
+              <button class="answer">Home Tool Markup Language</button>
+            </div>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="question-block" style="display: none;">
+            <h1 class="question">Which language is used for styling web pages?</h1>
+
+            <div class="answers">
+              <button class="answer">HTML</button>
+              <button class="answer" data-correct="true">CSS</button>
+              <button class="answer">Python</button>
+              <button class="answer">SQL</button>
+            </div>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="question-block" style="display: none;">
+            <h1 class="question">Which keyword is used to declare a constant in JavaScript?</h1>
+
+            <div class="answers">
+              <button class="answer">var</button>
+              <button class="answer">let</button>
+              <button class="answer" data-correct="true">const</button>
+              <button class="answer">static</button>
+            </div>
+          </div>
+
+          <div class="quiz-footer">
+            <p id="score">Score: 0</p>
+
+            <button id="next" class="next-button">Next</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
